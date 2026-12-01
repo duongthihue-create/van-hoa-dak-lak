@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import {
   MapPin,
   Landmark,
@@ -270,6 +270,14 @@ function CulturalMap() {
     return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}&travelmode=driving`
   }
   const [selectedPlace, setSelectedPlace] = useState(null)
+  useEffect(() => {
+  if (selectedPlace) {
+    document.getElementById('place-detail')?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    })
+  }
+}, [selectedPlace])
   const [selectedImage, setSelectedImage] = useState(null)
 
   const [searchTerm, setSearchTerm] = useState('')
