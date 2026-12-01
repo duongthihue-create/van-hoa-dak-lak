@@ -1,0 +1,512 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #26382d;
+  background: #faf9f4;
+}
+
+.website {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.header {
+  width: 100%;
+  min-height: 85px;
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.logo span {
+  font-size: 35px;
+}
+
+.logo h2 {
+  color: #285b3c;
+  font-size: 19px;
+  letter-spacing: 1px;
+}
+
+.logo small {
+  color: #8a7657;
+  font-size: 11px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: #35483a;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #bd8742;
+}
+
+.language {
+  border: 1px solid #d7c8a9;
+  background: #fff;
+  color: #315c3d;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* BANNER */
+
+/* BANNER */
+
+
+
+/* BANNER */
+
+.hero {
+  width: 100%;
+  aspect-ratio: 1648 / 896;
+  min-height: unset;
+  display: flex;
+  align-items: center;
+  padding: 0 7%;
+
+background-image:
+  linear-gradient(
+    90deg,
+    rgba(12, 35, 23, 0.58) 0%,
+    rgba(12, 35, 23, 0.38) 35%,
+    rgba(12, 35, 23, 0.08) 65%,
+    transparent 100%
+  ),
+  url("/images/daklak-banner.png");  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+    transform: translateY(48px);
+}
+
+.tag {
+  display: inline-block;
+  color: #ffe1a3;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.9);
+}
+
+.hero-content p {
+  max-width: 580px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #fff;
+  font-weight: 600;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 1);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+
+/* KHU VUC GIOI THIEU */
+
+.intro {
+  padding: 75px 7%;
+  text-align: center;
+}
+
+.intro .tag {
+  color: #a47a3d;
+  margin-bottom: 12px;
+}
+
+.intro h2 {
+  font-size: clamp(27px, 4vw, 34px);
+  color: #285b3c;
+  margin-bottom: 15px;
+}
+
+.intro > p {
+  color: #777;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* CAC THE CHUC NANG */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 45px;
+  align-items: stretch;
+}
+
+.feature-card {
+  min-width: 0;
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+  overflow-wrap: break-word;
+}
+
+.feature-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card span {
+  display: block;
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.feature-card h3 {
+  color: #315c3d;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 10px 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.feature-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* CHAN TRANG */
+
+.footer {
+  background: #1e402c;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.footer h3 {
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  color: #d9d2bd;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* MAY TINH BANG */
+
+@media (max-width: 1100px) {
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* DIEN THOAI */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 15px 5%;
+  }
+
+  .menu {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .menu a {
+    font-size: 12px;
+  }
+
+ .hero {
+  min-height: 500px;
+  padding: 35px 6%;
+  background-position: center top;
+}
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .primary-button,
+  .secondary-button {
+    padding: 13px 16px;
+    font-size: 14px;
+  }
+
+  .intro {
+    padding: 55px 6%;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .feature-card {
+    padding: 25px 20px;
+  }
+}/* ===== FOOTER ===== */
+
+.footer {
+  padding: 55px 6% 20px;
+  background: #203d2b;
+  color: #f5f5eb;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.footer h3 {
+  color: #e8c98b;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.footer h4 {
+  color: #e8c98b;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.footer p {
+  color: #e0e8dc;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  max-width: 1300px;
+  margin: 35px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+/* ===== NANG CAP THE CHUC NANG ===== */
+
+.feature-card {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid #edf0e8;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(35, 57, 38, 0.13);
+  border-color: #d8c49d;
+}
+
+.feature-card:focus-visible {
+  outline: 3px solid #bd8742;
+  outline-offset: 4px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* VIDEO GIOI THIEU */
+
+.intro-video {
+  padding: 65px 7%;
+  background: #f7f5ed;
+}
+
+.video-heading {
+  max-width: 850px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.video-heading span {
+  color: #a47a3d;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.video-heading h2 {
+  color: #285b3c;
+  font-size: clamp(25px, 4vw, 36px);
+  margin: 14px 0;
+}
+
+.video-heading p {
+  color: #687267;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.video-frame {
+  max-width: 1050px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.14);
+  background: #14271c;
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .intro-video {
+    padding: 45px 5%;
+  }
+
+  .video-heading p {
+    font-size: 14px;
+  }
+
+  .video-frame {
+    border-radius: 10px;
+  }
+}
+/* VIDEO GIỚI THIỆU */
+.intro-video {
+  padding: 65px 8%;
+  background: #f7f5ed;
+  text-align: center;
+}
+
+.video-heading {
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.video-heading span {
+  color: #a47732;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.video-heading h2 {
+  color: #244b35;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.video-heading p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.video-frame {
+  max-width: 1000px;
+  margin: auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.video-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+@media (max-width: 600px) {
+  .intro-video {
+    padding: 40px 5%;
+  }
+
+  .video-heading h2 {
+    font-size: 23px;
+  }
+}
